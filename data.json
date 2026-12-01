@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026-12-01T04:04:48.124Z",
+  "lastUpdated": "2026-12-01T22:59:18.335Z",
   "summary": {
-    "openReqs": 792,
+    "openReqs": 795,
     "avgTimeToFill": 82,
     "filledYTD": 486,
     "failedCancelled": 93,
@@ -10,7 +10,7 @@
   "campus": [
     {
       "label": "Tampa",
-      "count": 407,
+      "count": 417,
       "color": "#1B6A9C"
     },
     {
@@ -25,7 +25,7 @@
     },
     {
       "label": "Tallahassee",
-      "count": 7,
+      "count": 10,
       "color": "#7A9EB5"
     },
     {
@@ -37,22 +37,22 @@
   "mainFunnel": [
     {
       "label": "Passive Hiring",
-      "count": 251,
+      "count": 250,
       "color": "#1B6A9C"
     },
     {
       "label": "Backlog",
-      "count": 133,
+      "count": 136,
       "color": "#888780"
     },
     {
       "label": "Recruiter Review",
-      "count": 126,
+      "count": 125,
       "color": "#006747"
     },
     {
       "label": "HM Review",
-      "count": 119,
+      "count": 120,
       "color": "#534AB7"
     },
     {
@@ -82,7 +82,7 @@
     },
     {
       "label": "Pre-boarding",
-      "count": 13,
+      "count": 14,
       "color": "#5B8FA8"
     },
     {
@@ -99,17 +99,17 @@
   "activeFunnel": [
     {
       "label": "Recruiter Review",
-      "count": 111,
+      "count": 110,
       "color": "#006747"
     },
     {
       "label": "Backlog",
-      "count": 99,
+      "count": 102,
       "color": "#888780"
     },
     {
       "label": "HM Review",
-      "count": 31,
+      "count": 32,
       "color": "#534AB7"
     },
     {
@@ -146,7 +146,7 @@
   "reqTypes": [
     {
       "label": "Active",
-      "count": 272,
+      "count": 275,
       "color": "#004d35"
     },
     {
@@ -224,7 +224,7 @@
       "color": "#2A500B",
       "bgLight": "#E4EFD6",
       "bgDark": "#1a3309",
-      "count": 14
+      "count": 17
     }
   ],
   "agingRecords": [
@@ -807,7 +807,7 @@
           "reqId": "44754",
           "notionUrl": "https://www.notion.so/49e9ddf757a0837882ca81405e3984e6",
           "owner": "Aidi",
-          "campus": "",
+          "campus": "Tampa",
           "stage": "Backlog",
           "agingBand": "🟡 15–30",
           "department": "400100 - Univ Lib Deans Office"
@@ -2317,7 +2317,7 @@
           "reqId": "44653",
           "notionUrl": "https://www.notion.so/ef9da16beee847dd8c1459c619ab8f80",
           "owner": "Aidi",
-          "campus": "",
+          "campus": "Tampa",
           "stage": "Recruiter Review",
           "agingBand": "🟡 15–30",
           "department": "791000 - Research Integrity &Compliance"
@@ -2327,7 +2327,7 @@
           "reqId": "44656",
           "notionUrl": "https://www.notion.so/97e9de3873c14cb1a8e1e7ab40abee24",
           "owner": "Aidi",
-          "campus": "",
+          "campus": "Tampa",
           "stage": "Recruiter Review",
           "agingBand": "🟡 15–30",
           "department": "791000 - Research Integrity &Compliance"
@@ -2367,7 +2367,7 @@
           "reqId": "44627",
           "notionUrl": "https://www.notion.so/8e3d0950b0fc498cbc45ef104194d5b6",
           "owner": "Aidi",
-          "campus": "",
+          "campus": "Tallahassee",
           "stage": "Recruiter Review",
           "agingBand": "🟡 15–30",
           "department": "177500 - Inst For School Comm Partnersh"
@@ -2565,7 +2565,7 @@
           "reqId": "44789",
           "notionUrl": "https://www.notion.so/0099ddf757a082b8848c0132446c9701",
           "owner": "Aidi",
-          "campus": "",
+          "campus": "Tampa",
           "stage": "Backlog",
           "agingBand": "🟢 6–14",
           "department": "178000 - COEDU Arts 4ALL Florida"
@@ -2625,7 +2625,7 @@
           "reqId": "44755",
           "notionUrl": "https://www.notion.so/c379ddf757a082398f788192fc9ab298",
           "owner": "Aidi",
-          "campus": "",
+          "campus": "Tampa",
           "stage": "Backlog",
           "agingBand": "🟢 6–14",
           "department": "790100 - VP Research"
@@ -2635,7 +2635,7 @@
           "reqId": "44757",
           "notionUrl": "https://www.notion.so/2b89ddf757a083d2af828142b16996aa",
           "owner": "Aidi",
-          "campus": "",
+          "campus": "Tampa",
           "stage": "Recruiter Review",
           "agingBand": "🟢 6–14",
           "department": "400100 - Univ Lib Deans Office"
@@ -2645,7 +2645,7 @@
           "reqId": "44759",
           "notionUrl": "https://www.notion.so/fe09ddf757a083e8a3ac01d1a6f6b6e7",
           "owner": "Aidi",
-          "campus": "",
+          "campus": "Tampa",
           "stage": "Recruiter Review",
           "agingBand": "🟢 6–14",
           "department": "790300 - Sponsored Research"
@@ -2735,7 +2735,7 @@
           "reqId": "44628",
           "notionUrl": "https://www.notion.so/08ac2eaf22984673bed339e0994e5416",
           "owner": "Aidi",
-          "campus": "",
+          "campus": "Tallahassee",
           "stage": "Recruiter Review",
           "agingBand": "🟢 6–14",
           "department": "177500 - Inst For School Comm Partnersh"
@@ -2846,6 +2846,36 @@
       "status": "Healthy",
       "records": [
         {
+          "title": "OPS - Applications Developer II",
+          "reqId": "44841",
+          "notionUrl": "https://www.notion.so/aa29ddf757a08383971b0195a399f138",
+          "owner": "Aidi",
+          "campus": "Tampa",
+          "stage": "Backlog",
+          "agingBand": "🟢 0–2",
+          "department": ""
+        },
+        {
+          "title": "Program Director",
+          "reqId": "44853",
+          "notionUrl": "https://www.notion.so/5e09ddf757a0830ab4a681f3efa3f9b2",
+          "owner": "Aidi",
+          "campus": "Tallahassee",
+          "stage": "Backlog",
+          "agingBand": "🟢 0–2",
+          "department": ""
+        },
+        {
+          "title": "Asst Professor of Instruction",
+          "reqId": "44856",
+          "notionUrl": "https://www.notion.so/23a9ddf757a0836c9a5c01b0e6c0c64a",
+          "owner": "Aidi",
+          "campus": "Tampa",
+          "stage": "Backlog",
+          "agingBand": "🟢 0–2",
+          "department": ""
+        },
+        {
           "title": "Academic Svcs. Administrator - Chemical Eng",
           "reqId": "44823",
           "notionUrl": "https://www.notion.so/a799ddf757a082be96b2810c16e18a1e",
@@ -2930,8 +2960,8 @@
           "reqId": "44805",
           "notionUrl": "https://www.notion.so/5dc9ddf757a08342856b01ef73bc78ff",
           "owner": "Aidi",
-          "campus": "",
-          "stage": "Recruiter Review",
+          "campus": "Tampa",
+          "stage": "HM Review",
           "agingBand": "🟢 0–2",
           "department": "177800 - School Mental Health Collaborative"
         },
@@ -3155,7 +3185,7 @@
     {
       "label": "Recruiter Review",
       "avgDays": 24,
-      "count": 111,
+      "count": 110,
       "color": "#006747"
     },
     {
@@ -10961,8 +10991,8 @@
         "recruiter": "Aidi",
         "color": "#534AB7",
         "stalled": 8,
-        "totalActive": 46,
-        "stallRatePct": 17
+        "totalActive": 49,
+        "stallRatePct": 16
       },
       {
         "recruiter": "Katherine",
@@ -11056,7 +11086,7 @@
       },
       {
         "label": "Nov '26",
-        "count": 53
+        "count": 55
       }
     ]
   },
@@ -12419,7 +12449,7 @@
       "statuses": [
         {
           "label": "Passive Hiring",
-          "count": 23,
+          "count": 22,
           "color": "#1B6A9C"
         },
         {
@@ -12434,7 +12464,7 @@
         },
         {
           "label": "Pre-boarding",
-          "count": 7,
+          "count": 8,
           "color": "#5B8FA8"
         },
         {
@@ -12639,7 +12669,7 @@
       "filled": 119,
       "failed": 16,
       "ttf": 54,
-      "wip": 2,
+      "wip": 10,
       "agingRecords": [
         {
           "band": "🔴 31+",
@@ -13825,8 +13855,8 @@
       "bgLight": "#ece9f7",
       "bgDark": "#1f1a4d",
       "campus": "Tampa",
-      "reqs": 110,
-      "activeReqs": 86,
+      "reqs": 113,
+      "activeReqs": 89,
       "filled": 16,
       "failed": 7,
       "ttf": 131,
@@ -13941,7 +13971,7 @@
               "reqId": "44754",
               "notionUrl": "https://www.notion.so/49e9ddf757a0837882ca81405e3984e6",
               "owner": "Aidi",
-              "campus": "",
+              "campus": "Tampa",
               "stage": "Backlog",
               "agingBand": "🟡 15–30",
               "department": "400100 - Univ Lib Deans Office"
@@ -14011,7 +14041,7 @@
               "reqId": "44653",
               "notionUrl": "https://www.notion.so/ef9da16beee847dd8c1459c619ab8f80",
               "owner": "Aidi",
-              "campus": "",
+              "campus": "Tampa",
               "stage": "Recruiter Review",
               "agingBand": "🟡 15–30",
               "department": "791000 - Research Integrity &Compliance"
@@ -14021,7 +14051,7 @@
               "reqId": "44656",
               "notionUrl": "https://www.notion.so/97e9de3873c14cb1a8e1e7ab40abee24",
               "owner": "Aidi",
-              "campus": "",
+              "campus": "Tampa",
               "stage": "Recruiter Review",
               "agingBand": "🟡 15–30",
               "department": "791000 - Research Integrity &Compliance"
@@ -14031,7 +14061,7 @@
               "reqId": "44627",
               "notionUrl": "https://www.notion.so/8e3d0950b0fc498cbc45ef104194d5b6",
               "owner": "Aidi",
-              "campus": "",
+              "campus": "Tallahassee",
               "stage": "Recruiter Review",
               "agingBand": "🟡 15–30",
               "department": "177500 - Inst For School Comm Partnersh"
@@ -14159,7 +14189,7 @@
               "reqId": "44789",
               "notionUrl": "https://www.notion.so/0099ddf757a082b8848c0132446c9701",
               "owner": "Aidi",
-              "campus": "",
+              "campus": "Tampa",
               "stage": "Backlog",
               "agingBand": "🟢 6–14",
               "department": "178000 - COEDU Arts 4ALL Florida"
@@ -14189,7 +14219,7 @@
               "reqId": "44755",
               "notionUrl": "https://www.notion.so/c379ddf757a082398f788192fc9ab298",
               "owner": "Aidi",
-              "campus": "",
+              "campus": "Tampa",
               "stage": "Backlog",
               "agingBand": "🟢 6–14",
               "department": "790100 - VP Research"
@@ -14199,7 +14229,7 @@
               "reqId": "44757",
               "notionUrl": "https://www.notion.so/2b89ddf757a083d2af828142b16996aa",
               "owner": "Aidi",
-              "campus": "",
+              "campus": "Tampa",
               "stage": "Recruiter Review",
               "agingBand": "🟢 6–14",
               "department": "400100 - Univ Lib Deans Office"
@@ -14209,7 +14239,7 @@
               "reqId": "44759",
               "notionUrl": "https://www.notion.so/fe09ddf757a083e8a3ac01d1a6f6b6e7",
               "owner": "Aidi",
-              "campus": "",
+              "campus": "Tampa",
               "stage": "Recruiter Review",
               "agingBand": "🟢 6–14",
               "department": "790300 - Sponsored Research"
@@ -14269,7 +14299,7 @@
               "reqId": "44628",
               "notionUrl": "https://www.notion.so/08ac2eaf22984673bed339e0994e5416",
               "owner": "Aidi",
-              "campus": "",
+              "campus": "Tallahassee",
               "stage": "Recruiter Review",
               "agingBand": "🟢 6–14",
               "department": "177500 - Inst For School Comm Partnersh"
@@ -14320,12 +14350,42 @@
           "status": "Healthy",
           "records": [
             {
+              "title": "OPS - Applications Developer II",
+              "reqId": "44841",
+              "notionUrl": "https://www.notion.so/aa29ddf757a08383971b0195a399f138",
+              "owner": "Aidi",
+              "campus": "Tampa",
+              "stage": "Backlog",
+              "agingBand": "🟢 0–2",
+              "department": ""
+            },
+            {
+              "title": "Program Director",
+              "reqId": "44853",
+              "notionUrl": "https://www.notion.so/5e09ddf757a0830ab4a681f3efa3f9b2",
+              "owner": "Aidi",
+              "campus": "Tallahassee",
+              "stage": "Backlog",
+              "agingBand": "🟢 0–2",
+              "department": ""
+            },
+            {
+              "title": "Asst Professor of Instruction",
+              "reqId": "44856",
+              "notionUrl": "https://www.notion.so/23a9ddf757a0836c9a5c01b0e6c0c64a",
+              "owner": "Aidi",
+              "campus": "Tampa",
+              "stage": "Backlog",
+              "agingBand": "🟢 0–2",
+              "department": ""
+            },
+            {
               "title": "Application Developer II",
               "reqId": "44805",
               "notionUrl": "https://www.notion.so/5dc9ddf757a08342856b01ef73bc78ff",
               "owner": "Aidi",
-              "campus": "",
-              "stage": "Recruiter Review",
+              "campus": "Tampa",
+              "stage": "HM Review",
               "agingBand": "🟢 0–2",
               "department": "177800 - School Mental Health Collaborative"
             }
@@ -14341,8 +14401,8 @@
         },
         {
           "label": "Recruiter Review",
-          "avgDays": 16,
-          "count": 18,
+          "avgDays": 17,
+          "count": 17,
           "color": "#006747"
         },
         {
@@ -14373,23 +14433,23 @@
       "statuses": [
         {
           "label": "Backlog",
-          "count": 17,
+          "count": 20,
           "color": "#888780"
         },
         {
+          "label": "HM Review",
+          "count": 7,
+          "color": "#534AB7"
+        },
+        {
           "label": "Recruiter Review",
-          "count": 18,
+          "count": 17,
           "color": "#006747"
         },
         {
           "label": "Interview Stage",
           "count": 3,
           "color": "#D4880A"
-        },
-        {
-          "label": "HM Review",
-          "count": 6,
-          "color": "#534AB7"
         },
         {
           "label": "Sourced",
@@ -14466,13 +14526,13 @@
           "color": "#2A500B",
           "bgLight": "#E4EFD6",
           "bgDark": "#1a3309",
-          "count": 1
+          "count": 4
         }
       ],
       "funnel": [
         {
           "label": "Posted",
-          "count": 86
+          "count": 89
         },
         {
           "label": "Screened",
@@ -14480,7 +14540,7 @@
         },
         {
           "label": "HM Review",
-          "count": 6
+          "count": 7
         },
         {
           "label": "Interviews",
@@ -14493,18 +14553,18 @@
       ],
       "activeFunnel": [
         {
-          "label": "Recruiter Review",
-          "count": 18,
-          "color": "#006747"
-        },
-        {
           "label": "Backlog",
-          "count": 17,
+          "count": 20,
           "color": "#888780"
         },
         {
+          "label": "Recruiter Review",
+          "count": 17,
+          "color": "#006747"
+        },
+        {
           "label": "HM Review",
-          "count": 5,
+          "count": 6,
           "color": "#534AB7"
         },
         {
@@ -14526,7 +14586,7 @@
       "reqTypes": [
         {
           "label": "Active",
-          "count": 46,
+          "count": 49,
           "color": "#004d35"
         },
         {
@@ -14566,13 +14626,13 @@
         {
           "label": "Screened",
           "value": 0,
-          "target": 110,
+          "target": 113,
           "invert": false
         },
         {
           "label": "Interviews",
           "value": 3,
-          "target": 110,
+          "target": 113,
           "invert": false
         }
       ],
