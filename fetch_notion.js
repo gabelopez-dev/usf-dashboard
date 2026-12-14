@@ -187,7 +187,7 @@ async function main() {
   // Active statuses - kept "Open"/"Active" as harmless legacy entries in case
   // any rows still carry those values during the Katherine/Gabriel migration
   const activeStatuses = [
-    'Recruiter Review', 'Sourced', 'Screened', 'HM Review',
+    'Recruiter Review', 'Sourced', 'Sourcing', 'Screened', 'HM Review',
     'Interview Stage', 'Offer Stage', 'Pre-boarding', 'Backlog',
     'Targeted', 'Posted', 'Active (WIP)', 'Student Hiring', 'Faculty',
     'Open', 'Active', 'Passive', 'Screening',
@@ -286,13 +286,13 @@ async function main() {
   // Unknown/future stage names fall back to neutral gray at each lookup.
   const stageColors = {
     // sequential pipeline stages
-    'Sourced': '#00A693', 'Recruiter Review': '#006747', 'HM Review': '#534AB7',
+    'Sourcing': '#3FA7D6', 'Sourced': '#00A693', 'Recruiter Review': '#006747', 'HM Review': '#534AB7',
     'Interview Stage': '#D4880A', 'Offer Stage': '#CFC483', 'Pre-boarding': '#5B8FA8',
     // service-type categories
     'Passive Hiring': '#1B6A9C', 'Faculty Hiring': '#993556', 'Student Hiring': '#B5651D',
     'Evergreen / Continuous Pool': '#6B8E4E', 'Targeted Hiring': '#3A5A6A', 'Backlog': '#888780'
   };
-  const stageOrder = ['Sourced','Recruiter Review','HM Review','Interview Stage','Offer Stage','Pre-boarding'];
+  const stageOrder = ['Sourcing','Sourced','Recruiter Review','HM Review','Interview Stage','Offer Stage','Pre-boarding'];
 
   // BEGIN typeBreakdowns
   // Pipeline vs. Reqs by Type (Oct 2026). Pipeline = Active req type only, counted by Stage.
