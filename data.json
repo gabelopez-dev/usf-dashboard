@@ -1,9 +1,9 @@
 {
-  "lastUpdated": "2026-12-14T08:09:14.716Z",
+  "lastUpdated": "2026-12-14T16:26:29.718Z",
   "summary": {
-    "openReqs": 771,
+    "openReqs": 770,
     "avgTimeToFill": 81,
-    "filledYTD": 511,
+    "filledYTD": 513,
     "failedCancelled": 103,
     "inOfferStage": 11
   },
@@ -15,7 +15,7 @@
     },
     {
       "label": "St Pete",
-      "count": 39,
+      "count": 38,
       "color": "#006747"
     },
     {
@@ -62,7 +62,7 @@
     },
     {
       "label": "Student Hiring",
-      "count": 34,
+      "count": 33,
       "color": "#B5651D"
     },
     {
@@ -72,7 +72,7 @@
     },
     {
       "label": "Pre-boarding",
-      "count": 20,
+      "count": 19,
       "color": "#5B8FA8"
     },
     {
@@ -89,6 +89,11 @@
       "label": "Offer Stage",
       "count": 11,
       "color": "#CFC483"
+    },
+    {
+      "label": "Sourcing",
+      "count": 1,
+      "color": "#3FA7D6"
     }
   ],
   "activeFunnel": [
@@ -114,13 +119,18 @@
     },
     {
       "label": "Pre-boarding",
-      "count": 13,
+      "count": 12,
       "color": "#5B8FA8"
     },
     {
       "label": "Offer Stage",
       "count": 8,
       "color": "#CFC483"
+    },
+    {
+      "label": "Sourcing",
+      "count": 1,
+      "color": "#3FA7D6"
     },
     {
       "label": "Student Hiring",
@@ -156,7 +166,7 @@
     },
     {
       "label": "Faculty",
-      "count": 38,
+      "count": 37,
       "color": "#993556"
     },
     {
@@ -196,7 +206,7 @@
       "color": "#5E8C2E",
       "bgLight": "#EEF5E4",
       "bgDark": "#1a3309",
-      "count": 26
+      "count": 25
     },
     {
       "label": "🟢 3–5",
@@ -205,7 +215,7 @@
       "color": "#3B6D11",
       "bgLight": "#EAF3DE",
       "bgDark": "#1a3309",
-      "count": 19
+      "count": 20
     },
     {
       "label": "🟢 0–2",
@@ -2681,16 +2691,6 @@
           "department": "790300 - Sponsored Research"
         },
         {
-          "title": "Mgr Fiscal & Business Admin",
-          "reqId": "44734",
-          "notionUrl": "https://www.notion.so/1747a1f0d5124784a015d1839235d949",
-          "owner": "johncalebrese",
-          "campus": "St. Petersburg",
-          "stage": "Pre-boarding",
-          "agingBand": "🟢 6–14",
-          "department": "511201 - STP Arts And Sciences - Dean"
-        },
-        {
           "title": "Senior Strategic Data Analyst",
           "reqId": "44698",
           "notionUrl": "https://www.notion.so/a39e706ef028429b86a2c8ae31053e68",
@@ -2837,6 +2837,16 @@
           "stage": "Interview Stage",
           "agingBand": "🟢 3–5",
           "department": "511701 - STP COE Deans Office"
+        },
+        {
+          "title": "Director Financial Services - Engineering",
+          "reqId": "44857",
+          "notionUrl": "https://www.notion.so/8189ddf757a08334b0ea01c7143a3f49",
+          "owner": "Gabriel",
+          "campus": "Tampa",
+          "stage": "Sourcing",
+          "agingBand": "🟢 3–5",
+          "department": "210200 - Engr Resource Management"
         },
         {
           "title": "Academic Advisor II - Mechanical Eng",
@@ -3131,11 +3141,17 @@
     },
     {
       "label": "Other (191 depts)",
-      "count": 371,
+      "count": 370,
       "color": "#c8c7c2"
     }
   ],
   "stageMetrics": [
+    {
+      "label": "Sourcing",
+      "avgDays": 3,
+      "count": 1,
+      "color": "#3FA7D6"
+    },
     {
       "label": "Recruiter Review",
       "avgDays": 35,
@@ -3162,8 +3178,8 @@
     },
     {
       "label": "Pre-boarding",
-      "avgDays": 19,
-      "count": 13,
+      "avgDays": 20,
+      "count": 12,
       "color": "#5B8FA8"
     },
     {
@@ -7493,7 +7509,7 @@
       "notionUrl": "https://www.notion.so/ab19ab2139fb4e7ba0df7a22058ed77e"
     },
     {
-      "title": "Interim Instructional Labs Administrator – Woodshop/Digital Fabrication",
+      "title": "Interim Instructional Labs Administrator ��� Woodshop/Digital Fabrication",
       "reqId": "43258",
       "owner": "johncalebrese",
       "campus": "Tampa",
@@ -8956,6 +8972,17 @@
       "notionUrl": "https://www.notion.so/88d9fd38cb064cbbadd72adb2f6ce4b0"
     },
     {
+      "title": "Mgr Fiscal & Business Admin",
+      "reqId": "44734",
+      "owner": "johncalebrese",
+      "campus": "St. Petersburg",
+      "stage": "Hired",
+      "department": "511201 - STP Arts And Sciences - Dean",
+      "reqType": "Active",
+      "ttf": 0,
+      "notionUrl": "https://www.notion.so/1747a1f0d5124784a015d1839235d949"
+    },
+    {
       "title": "Athletics Assistant- Equipment/Olympic Sports",
       "reqId": "44641",
       "owner": "johncalebrese",
@@ -9009,6 +9036,17 @@
       "reqType": "Targeted",
       "ttf": 0,
       "notionUrl": "https://www.notion.so/a7a19031b29341fab34a58045b278a55"
+    },
+    {
+      "title": "Adjunct - Honors",
+      "reqId": "44612",
+      "owner": "johncalebrese",
+      "campus": "Tampa",
+      "stage": "Hired",
+      "department": "260000 - Honors College",
+      "reqType": "Faculty",
+      "ttf": 0,
+      "notionUrl": "https://www.notion.so/0af7aa82805c421aaa0d0c448d1b4f1f"
     },
     {
       "title": "Student Assistant- FB Video",
@@ -10120,6 +10158,13 @@
         "fillRatePct": 100
       },
       {
+        "department": "260000 - Honors College",
+        "filled": 5,
+        "failed": 0,
+        "cancelled": 0,
+        "fillRatePct": 100
+      },
+      {
         "department": "614400 - Molecular Medicine",
         "filled": 4,
         "failed": 0,
@@ -10156,13 +10201,6 @@
       },
       {
         "department": "390000 - Graduate Studies",
-        "filled": 4,
-        "failed": 0,
-        "cancelled": 0,
-        "fillRatePct": 100
-      },
-      {
-        "department": "260000 - Honors College",
         "filled": 4,
         "failed": 0,
         "cancelled": 0,
@@ -11142,6 +11180,13 @@
         "fillRatePct": null
       },
       {
+        "department": "511201 - STP Arts And Sciences - Dean",
+        "filled": 1,
+        "failed": 0,
+        "cancelled": 0,
+        "fillRatePct": 100
+      },
+      {
         "department": "582000 - Behavioral Health Science and Practice",
         "filled": 1,
         "failed": 0,
@@ -11400,8 +11445,8 @@
         "recruiter": "John",
         "color": "#1B6A9C",
         "stalled": 2,
-        "totalActive": 22,
-        "stallRatePct": 9
+        "totalActive": 21,
+        "stallRatePct": 10
       },
       {
         "recruiter": "Katherine",
@@ -11414,7 +11459,7 @@
         "recruiter": "Gabriel",
         "color": "#00A693",
         "stalled": 0,
-        "totalActive": 16,
+        "totalActive": 17,
         "stallRatePct": 0
       }
     ],
@@ -12562,8 +12607,8 @@
       "bgDark": "#2a0e1a",
       "campus": "Tampa",
       "reqs": 257,
-      "activeReqs": 67,
-      "filled": 163,
+      "activeReqs": 65,
+      "filled": 165,
       "failed": 27,
       "ttf": 65,
       "wip": 0,
@@ -12679,16 +12724,6 @@
               "stage": "Backlog",
               "agingBand": "🟢 6–14",
               "department": ""
-            },
-            {
-              "title": "Mgr Fiscal & Business Admin",
-              "reqId": "44734",
-              "notionUrl": "https://www.notion.so/1747a1f0d5124784a015d1839235d949",
-              "owner": "johncalebrese",
-              "campus": "St. Petersburg",
-              "stage": "Pre-boarding",
-              "agingBand": "🟢 6–14",
-              "department": "511201 - STP Arts And Sciences - Dean"
             },
             {
               "title": "Fund Strategy Analytics Manager",
@@ -12855,8 +12890,8 @@
         },
         {
           "label": "Pre-boarding",
-          "avgDays": 16,
-          "count": 7,
+          "avgDays": 18,
+          "count": 6,
           "color": "#5B8FA8"
         },
         {
@@ -12874,7 +12909,7 @@
         },
         {
           "label": "Pre-boarding",
-          "count": 14,
+          "count": 13,
           "color": "#5B8FA8"
         },
         {
@@ -12894,7 +12929,7 @@
         },
         {
           "label": "Student Hiring",
-          "count": 5,
+          "count": 4,
           "color": "#B5651D"
         },
         {
@@ -12944,7 +12979,7 @@
           "color": "#5E8C2E",
           "bgLight": "#EEF5E4",
           "bgDark": "#1a3309",
-          "count": 6
+          "count": 5
         },
         {
           "label": "🟢 3–5",
@@ -12968,7 +13003,7 @@
       "funnel": [
         {
           "label": "Posted",
-          "count": 67
+          "count": 65
         },
         {
           "label": "Screened",
@@ -12990,7 +13025,7 @@
       "activeFunnel": [
         {
           "label": "Pre-boarding",
-          "count": 7,
+          "count": 6,
           "color": "#5B8FA8"
         },
         {
@@ -13032,7 +13067,7 @@
         },
         {
           "label": "Active",
-          "count": 22,
+          "count": 21,
           "color": "#004d35"
         },
         {
@@ -13047,14 +13082,14 @@
         },
         {
           "label": "Faculty",
-          "count": 2,
+          "count": 1,
           "color": "#993556"
         }
       ],
       "goals": [
         {
           "label": "Reqs filled",
-          "value": 163,
+          "value": 165,
           "target": 10,
           "invert": false
         },
@@ -13095,7 +13130,7 @@
       "bgDark": "#042e24",
       "campus": "St Pete / Tampa",
       "reqs": 209,
-      "activeReqs": 51,
+      "activeReqs": 52,
       "filled": 136,
       "failed": 21,
       "ttf": 56,
@@ -13230,6 +13265,16 @@
               "department": "511701 - STP COE Deans Office"
             },
             {
+              "title": "Director Financial Services - Engineering",
+              "reqId": "44857",
+              "notionUrl": "https://www.notion.so/8189ddf757a08334b0ea01c7143a3f49",
+              "owner": "Gabriel",
+              "campus": "Tampa",
+              "stage": "Sourcing",
+              "agingBand": "🟢 3–5",
+              "department": "210200 - Engr Resource Management"
+            },
+            {
               "title": "Academic Advisor II - Mechanical Eng",
               "reqId": "44849",
               "notionUrl": "https://www.notion.so/34f9ddf757a082098ea9816d5f5654d6",
@@ -13301,6 +13346,12 @@
       ],
       "stageMetrics": [
         {
+          "label": "Sourcing",
+          "avgDays": 3,
+          "count": 1,
+          "color": "#3FA7D6"
+        },
+        {
           "label": "Recruiter Review",
           "avgDays": 7,
           "count": 4,
@@ -13352,6 +13403,11 @@
           "label": "Interview Stage",
           "count": 3,
           "color": "#D4880A"
+        },
+        {
+          "label": "Sourcing",
+          "count": 1,
+          "color": "#3FA7D6"
         },
         {
           "label": "Faculty Hiring",
@@ -13429,7 +13485,7 @@
           "color": "#3B6D11",
           "bgLight": "#EAF3DE",
           "bgDark": "#1a3309",
-          "count": 8
+          "count": 9
         },
         {
           "label": "🟢 0–2",
@@ -13444,7 +13500,7 @@
       "funnel": [
         {
           "label": "Posted",
-          "count": 51
+          "count": 52
         },
         {
           "label": "Screened",
@@ -13485,6 +13541,11 @@
           "color": "#5B8FA8"
         },
         {
+          "label": "Sourcing",
+          "count": 1,
+          "color": "#3FA7D6"
+        },
+        {
           "label": "HM Review",
           "count": 1,
           "color": "#534AB7"
@@ -13498,7 +13559,7 @@
       "reqTypes": [
         {
           "label": "Active",
-          "count": 16,
+          "count": 17,
           "color": "#004d35"
         },
         {
