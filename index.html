@@ -500,6 +500,17 @@ function renderInsights(data) {
     ? hbars(stageMetrics, { labelWidth: 130, value: i => i.avgDays, format: v => `${v}d`, extra: i => reqs(i.count) })
     : `<p class="empty">No stage timing yet</p>`;
 
+  const sd = data.stageDuration || null;
+  const sdRows = sd && Array.isArray(sd.stages)
+    ? sd.stages.map(m => ({ label: m.label, color: stageColor(m.label), medianDays: m.medianDays, avgDays: m.avgDays, count: m.count }))
+    : [];
+  const sdGoLive = sd && /^\d{4}-\d{2}-\d{2}$/.test(sd.goLiveDate || '')
+    ? new Date(+sd.goLiveDate.slice(0, 4), +sd.goLiveDate.slice(5, 7) - 1, +sd.goLiveDate.slice(8, 10)).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' })
+    : '';
+  const sdHTML = sdRows.length
+    ? hbars(sdRows, { labelWidth: 130, value: i => i.medianDays, format: v => `${v}d median`, extra: i => ` · avg ${esc(String(i.avgDays))}d · ${esc(String(i.count))} ${i.count === 1 ? 'stay' : 'stays'}` })
+    : `<p class="empty">${sdGoLive ? `No completed stays yet. Logging started ${esc(sdGoLive)}; a stay shows up here once a req leaves a stage.` : 'Stage history logging has not started yet.'}</p>`;
+
   const ttfType = (ins.avgTTFByReqType || []).map(i => ({ label: i.reqType, avgDays: i.avgDays, count: i.count }));
   const ttfCampus = (ins.avgTTFByCampus || []).map(i => ({ label: i.campus, avgDays: i.avgDays, count: i.count }));
   const ttfOpts = { labelWidth: 100, value: i => i.avgDays, format: v => `${v}d`, extra: i => reqs(i.count) };
@@ -535,6 +546,8 @@ function renderInsights(data) {
       ${card('Current time in stage', timeInStage, { note: 'Open Active-type reqs only: average days each req has been in its current stage so far. Not a historical average.', tip: 'Uses Time in Stage (Days), counted from the last stage change. Reqs that changed stage today (0 days) are left out.' })}
       ${card(`Stalled reqs (${stallDays}+ days)`, stallHTML, { note: `Share of each recruiter's Active-type reqs that are ${stallDays}+ days past their last stage change.`, tip: 'Reflects the req mix each recruiter carries; it is not a performance score.' })}
     </div>
+    ${card('Stage duration: completed stays', sdHTML, { note: `Median and average days reqs spent in each stage before leaving it, for stays that ended in the last 90 days. Paused time excluded. Measured from ${sdGoLive || 'when logging starts'}; earlier history is not available.`, tip: 'Active-type reqs only. A stay counts only if it started after logging began, so reqs already open at go-live count from their next stage change. Stage entry date comes from Last Activity.' })}
+    <div style="height:14px"></div>
     <div class="grid g-3">
       ${card('Avg TTF by req type', hbars(ttfType, { ...ttfOpts, color: () => '#534AB7' }), { note: 'Hired/Complete reqs only.' })}
       ${card('Avg TTF by campus', hbars(ttfCampus, { ...ttfOpts, labelWidth: 110, color: () => '#1B6A9C' }), { note: 'Hired/Complete reqs only.' })}

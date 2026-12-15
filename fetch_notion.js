@@ -683,6 +683,19 @@ async function main() {
     recruiters
   };
 
+  // Stage history logger. Writes row-level changes to a PRIVATE repo checkout (HISTORY_DIR) and
+  // returns per-stage aggregates only, which are the only history that goes into the public data.json.
+  // A failure here never blocks the dashboard sync.
+  try {
+    if (process.env.HISTORY_DIR) {
+      const history = require('./stage_history.js');
+      const agg = history.run(history.snapshotFromNotionPages(records, reqTypeNormalize));
+      if (agg) data.stageDuration = agg;
+    }
+  } catch (e) {
+    console.error('Stage history logger failed (dashboard sync continues):', e.message);
+  }
+
   const json = JSON.stringify(data, null, 2);
   console.log('Built data.json — open reqs:', data.summary.openReqs);
 
