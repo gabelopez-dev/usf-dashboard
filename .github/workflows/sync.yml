@@ -38,7 +38,7 @@ jobs:
           chmod 600 ~/.ssh/history_deploy_key
           ssh-keyscan -t ed25519,rsa github.com >> ~/.ssh/known_hosts 2>/dev/null
           GIT_SSH_COMMAND="ssh -i ~/.ssh/history_deploy_key -o IdentitiesOnly=yes" \
-            git clone --quiet git@github.com:gabelopez-dev/usf-dashboard-history.git history-repo
+            git clone --quiet git@github.com:usf-chr/usf-dashboard-history.git history-repo
           git -C history-repo config user.name "dashboard-sync"
           git -C history-repo config user.email "dashboard-sync@users.noreply.github.com"
 
@@ -47,7 +47,7 @@ jobs:
           NOTION_TOKEN: ${{ secrets.NOTION_TOKEN }}
           NOTION_DB_ID: ${{ secrets.NOTION_DB_ID }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          GITHUB_REPO: gabelopez-dev/usf-dashboard
+          GITHUB_REPO: usf-chr/recruiting-dashboard
           HISTORY_DIR: ${{ github.workspace }}/history-repo
         run: node fetch_notion.js
 
@@ -72,4 +72,4 @@ jobs:
       - name: Trigger GitHub Pages build
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: gh api -X POST repos/gabelopez-dev/usf-dashboard/pages/builds || true
+        run: gh api -X POST repos/usf-chr/recruiting-dashboard/pages/builds || true
