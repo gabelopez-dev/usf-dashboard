@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026-12-14T16:26:29.718Z",
+  "lastUpdated": "2026-12-15T05:31:10.520Z",
   "summary": {
-    "openReqs": 770,
+    "openReqs": 774,
     "avgTimeToFill": 81,
     "filledYTD": 513,
     "failedCancelled": 103,
@@ -10,12 +10,12 @@
   "campus": [
     {
       "label": "Tampa",
-      "count": 404,
+      "count": 405,
       "color": "#1B6A9C"
     },
     {
       "label": "St Pete",
-      "count": 38,
+      "count": 41,
       "color": "#006747"
     },
     {
@@ -37,17 +37,17 @@
   "mainFunnel": [
     {
       "label": "Passive Hiring",
-      "count": 242,
+      "count": 243,
       "color": "#1B6A9C"
     },
     {
       "label": "Backlog",
-      "count": 135,
+      "count": 137,
       "color": "#888780"
     },
     {
       "label": "Recruiter Review",
-      "count": 121,
+      "count": 122,
       "color": "#006747"
     },
     {
@@ -99,12 +99,12 @@
   "activeFunnel": [
     {
       "label": "Recruiter Review",
-      "count": 106,
+      "count": 107,
       "color": "#006747"
     },
     {
       "label": "Backlog",
-      "count": 101,
+      "count": 103,
       "color": "#888780"
     },
     {
@@ -146,12 +146,12 @@
   "reqTypes": [
     {
       "label": "Active",
-      "count": 273,
+      "count": 276,
       "color": "#004d35"
     },
     {
       "label": "Passive",
-      "count": 249,
+      "count": 250,
       "color": "#1B6A9C"
     },
     {
@@ -197,7 +197,7 @@
       "color": "#BA7517",
       "bgLight": "#FAEEDA",
       "bgDark": "#3d2504",
-      "count": 20
+      "count": 22
     },
     {
       "label": "🟢 6–14",
@@ -206,7 +206,7 @@
       "color": "#5E8C2E",
       "bgLight": "#EEF5E4",
       "bgDark": "#1a3309",
-      "count": 25
+      "count": 24
     },
     {
       "label": "🟢 3–5",
@@ -215,7 +215,7 @@
       "color": "#3B6D11",
       "bgLight": "#EAF3DE",
       "bgDark": "#1a3309",
-      "count": 20
+      "count": 13
     },
     {
       "label": "🟢 0–2",
@@ -224,7 +224,7 @@
       "color": "#2A500B",
       "bgLight": "#E4EFD6",
       "bgDark": "#1a3309",
-      "count": 0
+      "count": 9
     }
   ],
   "agingRecords": [
@@ -2323,6 +2323,16 @@
       "status": "Slowing",
       "records": [
         {
+          "title": "Business Development Associate",
+          "reqId": "44861",
+          "notionUrl": "https://www.notion.so/b329ddf757a08366b38101594cdbfc17",
+          "owner": "Gabriel",
+          "campus": "St. Petersburg",
+          "stage": "Backlog",
+          "agingBand": "🟡 15–30",
+          "department": "142800 - MCOB Executive Education Center"
+        },
+        {
           "title": "Student Accounting Operations Analyst (Fiscal & Business Analyst)",
           "reqId": "44804",
           "notionUrl": "https://www.notion.so/f219ddf757a0820980c00182631e2846",
@@ -2521,6 +2531,16 @@
           "stage": "Interview Stage",
           "agingBand": "🟡 15–30",
           "department": "043000 - Student Health Services"
+        },
+        {
+          "title": "Director of Experiential Learning & Engagement",
+          "reqId": "43315",
+          "notionUrl": "https://www.notion.so/f417480722cf415ba25ea8072e158bef",
+          "owner": "johncalebrese",
+          "campus": "Tampa",
+          "stage": "HM Review",
+          "agingBand": "🟡 15–30",
+          "department": "019000 - Unv Community Partnerships"
         }
       ]
     },
@@ -2559,26 +2579,6 @@
           "stage": "Backlog",
           "agingBand": "🟢 6–14",
           "department": "Florida Inst of Oceanography"
-        },
-        {
-          "title": "Advancement Administrator - Engineering",
-          "reqId": "44897",
-          "notionUrl": "https://www.notion.so/6509ddf757a08256934c01593d4a0bde",
-          "owner": "Gabriel",
-          "campus": "Tampa",
-          "stage": "Backlog",
-          "agingBand": "🟢 6–14",
-          "department": ""
-        },
-        {
-          "title": "Accounting Assistant",
-          "reqId": "44889",
-          "notionUrl": "https://www.notion.so/9259ddf757a083b7ac3901b381c07466",
-          "owner": "Gabriel",
-          "campus": "St. Petersburg",
-          "stage": "Backlog",
-          "agingBand": "🟢 6–14",
-          "department": ""
         },
         {
           "title": "Maintenance Technician",
@@ -2651,16 +2651,6 @@
           "department": "511401 - STP Business Adm - Dean Office"
         },
         {
-          "title": "Business Development Associate",
-          "reqId": "44861",
-          "notionUrl": "https://www.notion.so/b329ddf757a08366b38101594cdbfc17",
-          "owner": "Gabriel",
-          "campus": "St. Petersburg",
-          "stage": "Backlog",
-          "agingBand": "🟢 6–14",
-          "department": "142800 - MCOB Executive Education Center"
-        },
-        {
           "title": "Application Developer II",
           "reqId": "44805",
           "notionUrl": "https://www.notion.so/5dc9ddf757a08342856b01ef73bc78ff",
@@ -2679,6 +2669,16 @@
           "stage": "Backlog",
           "agingBand": "🟢 6–14",
           "department": "790100 - VP Research"
+        },
+        {
+          "title": "Coordinator Library Operations",
+          "reqId": "44757",
+          "notionUrl": "https://www.notion.so/2b89ddf757a083d2af828142b16996aa",
+          "owner": "Aidi",
+          "campus": "Tampa",
+          "stage": "HM Review",
+          "agingBand": "🟢 6–14",
+          "department": "400100 - Univ Lib Deans Office"
         },
         {
           "title": "Sponsored Research Admin I",
@@ -2709,6 +2709,26 @@
           "stage": "Backlog",
           "agingBand": "🟢 6–14",
           "department": "177500 - Inst For School Comm Partnersh"
+        },
+        {
+          "title": "Procurement Associate",
+          "reqId": "44645",
+          "notionUrl": "https://www.notion.so/b2d8ce87dc6a4f1ab5fb310f934b72bc",
+          "owner": "johncalebrese",
+          "campus": "Tampa",
+          "stage": "Interview Stage",
+          "agingBand": "🟢 6–14",
+          "department": "027900 - Procurement & Payment Services"
+        },
+        {
+          "title": "Payroll Accountant",
+          "reqId": "44665",
+          "notionUrl": "https://www.notion.so/ada4324069504c83af4d2f4db437931c",
+          "owner": "johncalebrese",
+          "campus": "Tampa",
+          "stage": "Interview Stage",
+          "agingBand": "🟢 6–14",
+          "department": "020600 - University Controllers Office"
         },
         {
           "title": "Maintenance & Repair Worker",
@@ -2769,16 +2789,6 @@
           "stage": "HM Review",
           "agingBand": "🟢 6–14",
           "department": "391000 - Fl Center For Cybersecurity"
-        },
-        {
-          "title": "Director of Experiential Learning & Engagement",
-          "reqId": "43315",
-          "notionUrl": "https://www.notion.so/f417480722cf415ba25ea8072e158bef",
-          "owner": "johncalebrese",
-          "campus": "Tampa",
-          "stage": "HM Review",
-          "agingBand": "🟢 6–14",
-          "department": "019000 - Unv Community Partnerships"
         }
       ]
     },
@@ -2829,16 +2839,6 @@
           "department": "210500 - Mechanical Engineering"
         },
         {
-          "title": "Staff Assistant",
-          "reqId": "44825",
-          "notionUrl": "https://www.notion.so/aaf9ddf757a08276bf65819114ed7b4b",
-          "owner": "Gabriel",
-          "campus": "St. Petersburg",
-          "stage": "Interview Stage",
-          "agingBand": "🟢 3–5",
-          "department": "511701 - STP COE Deans Office"
-        },
-        {
           "title": "Director Financial Services - Engineering",
           "reqId": "44857",
           "notionUrl": "https://www.notion.so/8189ddf757a08334b0ea01c7143a3f49",
@@ -2857,56 +2857,6 @@
           "stage": "Recruiter Review",
           "agingBand": "🟢 3–5",
           "department": "210500 - Mechanical Engineering"
-        },
-        {
-          "title": "Coordinator Library Operations",
-          "reqId": "44757",
-          "notionUrl": "https://www.notion.so/2b89ddf757a083d2af828142b16996aa",
-          "owner": "Aidi",
-          "campus": "Tampa",
-          "stage": "HM Review",
-          "agingBand": "🟢 3–5",
-          "department": "400100 - Univ Lib Deans Office"
-        },
-        {
-          "title": "Procurement Associate",
-          "reqId": "44645",
-          "notionUrl": "https://www.notion.so/b2d8ce87dc6a4f1ab5fb310f934b72bc",
-          "owner": "johncalebrese",
-          "campus": "Tampa",
-          "stage": "Interview Stage",
-          "agingBand": "🟢 3–5",
-          "department": "027900 - Procurement & Payment Services"
-        },
-        {
-          "title": "Payroll Accountant",
-          "reqId": "44665",
-          "notionUrl": "https://www.notion.so/ada4324069504c83af4d2f4db437931c",
-          "owner": "johncalebrese",
-          "campus": "Tampa",
-          "stage": "Interview Stage",
-          "agingBand": "🟢 3–5",
-          "department": "020600 - University Controllers Office"
-        },
-        {
-          "title": "Academic Program Specialist",
-          "reqId": "44664",
-          "notionUrl": "https://www.notion.so/03a00b490ef340ba9a073bbc0947fad5",
-          "owner": "Gabriel",
-          "campus": "St. Petersburg",
-          "stage": "Interview Stage",
-          "agingBand": "🟢 3–5",
-          "department": "511413 - STP MCOB Undergraduate Studies"
-        },
-        {
-          "title": "Program Manager",
-          "reqId": "44597",
-          "notionUrl": "https://www.notion.so/2951837b7f484332a9b39a2b268e1de4",
-          "owner": "Gabriel",
-          "campus": "St. Petersburg",
-          "stage": "Offer Stage",
-          "agingBand": "🟢 3–5",
-          "department": "510416 - STP Student Outreach and Support"
         },
         {
           "title": "Academic Program Specialist",
@@ -2969,16 +2919,6 @@
           "department": "043500 - Housing & Residential ED"
         },
         {
-          "title": "Academic Svcs. Administrator - Mechanical Eng",
-          "reqId": "44191",
-          "notionUrl": "https://www.notion.so/8969cc003995496488c89087857ac4e5",
-          "owner": "Gabriel",
-          "campus": "Tampa",
-          "stage": "Interview Stage",
-          "agingBand": "🟢 3–5",
-          "department": "210500 - Mechanical Engineering"
-        },
-        {
           "title": "Academic Services Administrator",
           "reqId": "43996",
           "notionUrl": "https://www.notion.so/e96fcdac40284d30a2d6e8ba514c415f",
@@ -2995,7 +2935,98 @@
       "color": "#2A500B",
       "bgLight": "#E4EFD6",
       "status": "Healthy",
-      "records": []
+      "records": [
+        {
+          "title": "Adjunct",
+          "reqId": "44922",
+          "notionUrl": "https://www.notion.so/4f39ddf757a083b080a10172f85d71c2",
+          "owner": "Gabriel",
+          "campus": "St. Petersburg",
+          "stage": "Backlog",
+          "agingBand": "🟢 0–2",
+          "department": "512404 - STP School of Art & Art History"
+        },
+        {
+          "title": "Department Operations Manager 1",
+          "reqId": "44932",
+          "notionUrl": "https://www.notion.so/04b9ddf757a083da968f8164f10ac3ee",
+          "owner": "Gabriel",
+          "campus": "St. Petersburg",
+          "stage": "Backlog",
+          "agingBand": "🟢 0–2",
+          "department": "511294 - STP Journalism And Digital Comm"
+        },
+        {
+          "title": "Other Hourly Professional/Support",
+          "reqId": "44942",
+          "notionUrl": "https://www.notion.so/5009ddf757a083b280a6810e17f926e3",
+          "owner": "Gabriel",
+          "campus": "St. Petersburg",
+          "stage": "Backlog",
+          "agingBand": "🟢 0–2",
+          "department": "250000 - College of Marine Science"
+        },
+        {
+          "title": "OPS Visiting Research Scholar - Civil & Environmental Engineering",
+          "reqId": "44937",
+          "notionUrl": "https://www.notion.so/bab9ddf757a08235b13281580028c262",
+          "owner": "Gabriel",
+          "campus": "Tampa",
+          "stage": "Backlog",
+          "agingBand": "🟢 0–2",
+          "department": "210400 - Civil & Environmental Engr"
+        },
+        {
+          "title": "Advancement Administrator - Engineering",
+          "reqId": "44897",
+          "notionUrl": "https://www.notion.so/6509ddf757a08256934c01593d4a0bde",
+          "owner": "Gabriel",
+          "campus": "Tampa",
+          "stage": "Recruiter Review",
+          "agingBand": "🟢 0–2",
+          "department": ""
+        },
+        {
+          "title": "Accounting Assistant",
+          "reqId": "44889",
+          "notionUrl": "https://www.notion.so/9259ddf757a083b7ac3901b381c07466",
+          "owner": "Gabriel",
+          "campus": "St. Petersburg",
+          "stage": "Interview Stage",
+          "agingBand": "🟢 0–2",
+          "department": ""
+        },
+        {
+          "title": "Staff Assistant",
+          "reqId": "44825",
+          "notionUrl": "https://www.notion.so/aaf9ddf757a08276bf65819114ed7b4b",
+          "owner": "Gabriel",
+          "campus": "St. Petersburg",
+          "stage": "Interview Stage",
+          "agingBand": "🟢 0–2",
+          "department": "511701 - STP COE Deans Office"
+        },
+        {
+          "title": "Academic Program Specialist",
+          "reqId": "44664",
+          "notionUrl": "https://www.notion.so/03a00b490ef340ba9a073bbc0947fad5",
+          "owner": "Gabriel",
+          "campus": "St. Petersburg",
+          "stage": "Interview Stage",
+          "agingBand": "🟢 0–2",
+          "department": "511413 - STP MCOB Undergraduate Studies"
+        },
+        {
+          "title": "Program Manager",
+          "reqId": "44597",
+          "notionUrl": "https://www.notion.so/2951837b7f484332a9b39a2b268e1de4",
+          "owner": "Gabriel",
+          "campus": "St. Petersburg",
+          "stage": "Offer Stage",
+          "agingBand": "🟢 0–2",
+          "department": "510416 - STP Student Outreach and Support"
+        }
+      ]
     }
   ],
   "department": [
@@ -3140,27 +3171,27 @@
       "color": "#CFC483"
     },
     {
-      "label": "Other (191 depts)",
-      "count": 370,
+      "label": "Other (193 depts)",
+      "count": 374,
       "color": "#c8c7c2"
     }
   ],
   "stageMetrics": [
     {
       "label": "Sourcing",
-      "avgDays": 3,
+      "avgDays": 4,
       "count": 1,
       "color": "#3FA7D6"
     },
     {
       "label": "Recruiter Review",
-      "avgDays": 35,
-      "count": 106,
+      "avgDays": 36,
+      "count": 107,
       "color": "#006747"
     },
     {
       "label": "HM Review",
-      "avgDays": 60,
+      "avgDays": 61,
       "count": 29,
       "color": "#534AB7"
     },
@@ -3178,19 +3209,19 @@
     },
     {
       "label": "Pre-boarding",
-      "avgDays": 20,
+      "avgDays": 21,
       "count": 12,
       "color": "#5B8FA8"
     },
     {
       "label": "Backlog",
       "avgDays": 34,
-      "count": 133,
+      "count": 135,
       "color": "#888780"
     },
     {
       "label": "Targeted Hiring",
-      "avgDays": 80,
+      "avgDays": 81,
       "count": 1,
       "color": "#3A5A6A"
     }
@@ -3369,7 +3400,7 @@
       "stage": "Canceled",
       "department": "041500 - Counseling Center",
       "reqType": "Active",
-      "ttf": 325,
+      "ttf": 326,
       "notionUrl": "https://www.notion.so/62b088df4d81447994bcd7e8ccf00a22"
     },
     {
@@ -3435,7 +3466,7 @@
       "stage": "Canceled",
       "department": "047700 - Career & Professional Dev",
       "reqType": "Active",
-      "ttf": 273,
+      "ttf": 274,
       "notionUrl": "https://www.notion.so/38cc22579bda4f159365f3843a6482e3"
     },
     {
@@ -3633,7 +3664,7 @@
       "stage": "Failed Search",
       "department": "051000 - Athletic Administration",
       "reqType": "Active",
-      "ttf": 215,
+      "ttf": 216,
       "notionUrl": "https://www.notion.so/a0239e74bd2a46dbb004af24c7ae0ccb"
     },
     {
@@ -3732,7 +3763,7 @@
       "stage": "Hired",
       "department": "171700 - Lang, Lit, EdD, Excep Ed, PE",
       "reqType": "Faculty",
-      "ttf": 189,
+      "ttf": 190,
       "notionUrl": "https://www.notion.so/8303906d44fc41ebb09ec5eba6e2d3e6"
     },
     {
@@ -3846,6 +3877,17 @@
       "notionUrl": "https://www.notion.so/b16dba877c4c4a21b901561f641ee526"
     },
     {
+      "title": "AI Healthcare Engineer",
+      "reqId": "43891",
+      "owner": "Rebecca",
+      "campus": "Tampa",
+      "stage": "Hired",
+      "department": "612800 - Dept Of Otolary",
+      "reqType": "Evergreen",
+      "ttf": 167,
+      "notionUrl": "https://www.notion.so/9d7122807242471cba1b12f8c38af502"
+    },
+    {
       "title": "Clinical Research Associate",
       "reqId": "42901",
       "owner": "Rebecca",
@@ -3855,17 +3897,6 @@
       "reqType": "Active",
       "ttf": 167,
       "notionUrl": "https://www.notion.so/fe91eb6ccb2e45d586b634c01e577816"
-    },
-    {
-      "title": "AI Healthcare Engineer",
-      "reqId": "43891",
-      "owner": "Rebecca",
-      "campus": "Tampa",
-      "stage": "Hired",
-      "department": "612800 - Dept Of Otolary",
-      "reqType": "Evergreen",
-      "ttf": 166,
-      "notionUrl": "https://www.notion.so/9d7122807242471cba1b12f8c38af502"
     },
     {
       "title": "Research Lab Technician",
@@ -4726,6 +4757,17 @@
       "notionUrl": "https://www.notion.so/567b417895444776993301415fe823e9"
     },
     {
+      "title": "Student Assistant/ Equipment Operations-Football",
+      "reqId": "44266",
+      "owner": "johncalebrese",
+      "campus": "Tampa",
+      "stage": "Hired",
+      "department": "051000 - Athletic Administration",
+      "reqType": "Student",
+      "ttf": 112,
+      "notionUrl": "https://www.notion.so/e8a7ccd60e574aa385d3c5169367cd78"
+    },
+    {
       "title": "Clinical Psychologist",
       "reqId": "43692",
       "owner": "johncalebrese",
@@ -4768,17 +4810,6 @@
       "reqType": "Active",
       "ttf": 112,
       "notionUrl": "https://www.notion.so/94786f9457164c66898500a42df739b5"
-    },
-    {
-      "title": "Student Assistant/ Equipment Operations-Football",
-      "reqId": "44266",
-      "owner": "johncalebrese",
-      "campus": "Tampa",
-      "stage": "Hired",
-      "department": "051000 - Athletic Administration",
-      "reqType": "Student",
-      "ttf": 111,
-      "notionUrl": "https://www.notion.so/e8a7ccd60e574aa385d3c5169367cd78"
     },
     {
       "title": "Project Manager",
@@ -4847,6 +4878,17 @@
       "notionUrl": "https://www.notion.so/15768ab30dda46fdaebe9171740963d1"
     },
     {
+      "title": "Student Assistant/Sports Medicine",
+      "reqId": "44288",
+      "owner": "johncalebrese",
+      "campus": "Tampa",
+      "stage": "Hired",
+      "department": "051000 - Athletic Administration",
+      "reqType": "Student",
+      "ttf": 109,
+      "notionUrl": "https://www.notion.so/f20d8c4622024d9ba02b0557a060bda9"
+    },
+    {
       "title": "Graduate Research Assistant",
       "reqId": "43795",
       "owner": "Rebecca",
@@ -4856,17 +4898,6 @@
       "reqType": "Student",
       "ttf": 109,
       "notionUrl": "https://www.notion.so/896cb07f506a4bdba773a03ab4759934"
-    },
-    {
-      "title": "Student Assistant/Sports Medicine",
-      "reqId": "44288",
-      "owner": "johncalebrese",
-      "campus": "Tampa",
-      "stage": "Hired",
-      "department": "051000 - Athletic Administration",
-      "reqType": "Student",
-      "ttf": 108,
-      "notionUrl": "https://www.notion.so/f20d8c4622024d9ba02b0557a060bda9"
     },
     {
       "title": "Research Project Manager II",
@@ -5243,6 +5274,17 @@
       "notionUrl": "https://www.notion.so/99ecc3530d9348958159d791ba69bbda"
     },
     {
+      "title": "Clinical Research Coordin",
+      "reqId": "44359",
+      "owner": "Rebecca",
+      "campus": "USF Health",
+      "stage": "Hired",
+      "department": "612500 - Dept Of Neurol",
+      "reqType": "Passive",
+      "ttf": 95,
+      "notionUrl": "https://www.notion.so/26784c2d0a554b318c5646de9895466c"
+    },
+    {
       "title": "Residence Life Coordinator",
       "reqId": "44335",
       "owner": "johncalebrese",
@@ -5285,17 +5327,6 @@
       "reqType": "Passive",
       "ttf": 95,
       "notionUrl": "https://www.notion.so/b61fd564bb694ef5ba51e3e56d04562b"
-    },
-    {
-      "title": "Clinical Research Coordin",
-      "reqId": "44359",
-      "owner": "Rebecca",
-      "campus": "USF Health",
-      "stage": "Hired",
-      "department": "612500 - Dept Of Neurol",
-      "reqType": "Passive",
-      "ttf": 94,
-      "notionUrl": "https://www.notion.so/26784c2d0a554b318c5646de9895466c"
     },
     {
       "title": "Academic Services Admin",
@@ -7509,7 +7540,7 @@
       "notionUrl": "https://www.notion.so/ab19ab2139fb4e7ba0df7a22058ed77e"
     },
     {
-      "title": "Interim Instructional Labs Administrator ��� Woodshop/Digital Fabrication",
+      "title": "Interim Instructional Labs Administrator – Woodshop/Digital Fabrication",
       "reqId": "43258",
       "owner": "johncalebrese",
       "campus": "Tampa",
@@ -11459,7 +11490,7 @@
         "recruiter": "Gabriel",
         "color": "#00A693",
         "stalled": 0,
-        "totalActive": 17,
+        "totalActive": 20,
         "stallRatePct": 0
       }
     ],
@@ -11544,7 +11575,7 @@
       },
       {
         "label": "Dec '26",
-        "count": 4
+        "count": 6
       }
     ]
   },
@@ -12332,43 +12363,43 @@
       "stageMetrics": [
         {
           "label": "Recruiter Review",
-          "avgDays": 50,
+          "avgDays": 51,
           "count": 21,
           "color": "#006747"
         },
         {
           "label": "HM Review",
-          "avgDays": 78,
+          "avgDays": 79,
           "count": 19,
           "color": "#534AB7"
         },
         {
           "label": "Interview Stage",
-          "avgDays": 41,
+          "avgDays": 42,
           "count": 2,
           "color": "#D4880A"
         },
         {
           "label": "Offer Stage",
-          "avgDays": 49,
+          "avgDays": 50,
           "count": 2,
           "color": "#CFC483"
         },
         {
           "label": "Pre-boarding",
-          "avgDays": 20,
+          "avgDays": 21,
           "count": 2,
           "color": "#5B8FA8"
         },
         {
           "label": "Backlog",
-          "avgDays": 21,
+          "avgDays": 22,
           "count": 31,
           "color": "#888780"
         },
         {
           "label": "Targeted Hiring",
-          "avgDays": 80,
+          "avgDays": 81,
           "count": 1,
           "color": "#3A5A6A"
         }
@@ -12696,6 +12727,16 @@
               "stage": "Interview Stage",
               "agingBand": "🟡 15–30",
               "department": "043000 - Student Health Services"
+            },
+            {
+              "title": "Director of Experiential Learning & Engagement",
+              "reqId": "43315",
+              "notionUrl": "https://www.notion.so/f417480722cf415ba25ea8072e158bef",
+              "owner": "johncalebrese",
+              "campus": "Tampa",
+              "stage": "HM Review",
+              "agingBand": "🟡 15–30",
+              "department": "019000 - Unv Community Partnerships"
             }
           ]
         },
@@ -12726,6 +12767,26 @@
               "department": ""
             },
             {
+              "title": "Procurement Associate",
+              "reqId": "44645",
+              "notionUrl": "https://www.notion.so/b2d8ce87dc6a4f1ab5fb310f934b72bc",
+              "owner": "johncalebrese",
+              "campus": "Tampa",
+              "stage": "Interview Stage",
+              "agingBand": "🟢 6–14",
+              "department": "027900 - Procurement & Payment Services"
+            },
+            {
+              "title": "Payroll Accountant",
+              "reqId": "44665",
+              "notionUrl": "https://www.notion.so/ada4324069504c83af4d2f4db437931c",
+              "owner": "johncalebrese",
+              "campus": "Tampa",
+              "stage": "Interview Stage",
+              "agingBand": "🟢 6–14",
+              "department": "020600 - University Controllers Office"
+            },
+            {
               "title": "Fund Strategy Analytics Manager",
               "reqId": "44490",
               "notionUrl": "https://www.notion.so/347fe04eb3564ef18bb873e850fef8dc",
@@ -12744,16 +12805,6 @@
               "stage": "HM Review",
               "agingBand": "🟢 6–14",
               "department": "391000 - Fl Center For Cybersecurity"
-            },
-            {
-              "title": "Director of Experiential Learning & Engagement",
-              "reqId": "43315",
-              "notionUrl": "https://www.notion.so/f417480722cf415ba25ea8072e158bef",
-              "owner": "johncalebrese",
-              "campus": "Tampa",
-              "stage": "HM Review",
-              "agingBand": "🟢 6–14",
-              "department": "019000 - Unv Community Partnerships"
             }
           ]
         },
@@ -12792,26 +12843,6 @@
               "stage": "Pre-boarding",
               "agingBand": "🟢 3–5",
               "department": ""
-            },
-            {
-              "title": "Procurement Associate",
-              "reqId": "44645",
-              "notionUrl": "https://www.notion.so/b2d8ce87dc6a4f1ab5fb310f934b72bc",
-              "owner": "johncalebrese",
-              "campus": "Tampa",
-              "stage": "Interview Stage",
-              "agingBand": "🟢 3–5",
-              "department": "027900 - Procurement & Payment Services"
-            },
-            {
-              "title": "Payroll Accountant",
-              "reqId": "44665",
-              "notionUrl": "https://www.notion.so/ada4324069504c83af4d2f4db437931c",
-              "owner": "johncalebrese",
-              "campus": "Tampa",
-              "stage": "Interview Stage",
-              "agingBand": "🟢 3–5",
-              "department": "020600 - University Controllers Office"
             },
             {
               "title": "Associate VP Athletics Retail Ops",
@@ -12866,37 +12897,37 @@
       "stageMetrics": [
         {
           "label": "Recruiter Review",
-          "avgDays": 22,
+          "avgDays": 23,
           "count": 3,
           "color": "#006747"
         },
         {
           "label": "HM Review",
-          "avgDays": 10,
+          "avgDays": 11,
           "count": 2,
           "color": "#534AB7"
         },
         {
           "label": "Interview Stage",
-          "avgDays": 7,
+          "avgDays": 8,
           "count": 5,
           "color": "#D4880A"
         },
         {
           "label": "Offer Stage",
-          "avgDays": 3,
+          "avgDays": 4,
           "count": 2,
           "color": "#CFC483"
         },
         {
           "label": "Pre-boarding",
-          "avgDays": 18,
+          "avgDays": 19,
           "count": 6,
           "color": "#5B8FA8"
         },
         {
           "label": "Backlog",
-          "avgDays": 6,
+          "avgDays": 7,
           "count": 2,
           "color": "#888780"
         }
@@ -12970,7 +13001,7 @@
           "color": "#BA7517",
           "bgLight": "#FAEEDA",
           "bgDark": "#3d2504",
-          "count": 5
+          "count": 6
         },
         {
           "label": "🟢 6–14",
@@ -12979,7 +13010,7 @@
           "color": "#5E8C2E",
           "bgLight": "#EEF5E4",
           "bgDark": "#1a3309",
-          "count": 5
+          "count": 6
         },
         {
           "label": "🟢 3–5",
@@ -12988,7 +13019,7 @@
           "color": "#3B6D11",
           "bgLight": "#EAF3DE",
           "bgDark": "#1a3309",
-          "count": 9
+          "count": 7
         },
         {
           "label": "🟢 0–2",
@@ -13129,12 +13160,12 @@
       "bgLight": "#e6f2ed",
       "bgDark": "#042e24",
       "campus": "St Pete / Tampa",
-      "reqs": 209,
-      "activeReqs": 52,
+      "reqs": 213,
+      "activeReqs": 56,
       "filled": 136,
       "failed": 21,
       "ttf": 56,
-      "wip": 6,
+      "wip": 7,
       "agingRecords": [
         {
           "band": "🔴 31+",
@@ -13148,7 +13179,18 @@
           "color": "#BA7517",
           "bgLight": "#FAEEDA",
           "status": "Slowing",
-          "records": []
+          "records": [
+            {
+              "title": "Business Development Associate",
+              "reqId": "44861",
+              "notionUrl": "https://www.notion.so/b329ddf757a08366b38101594cdbfc17",
+              "owner": "Gabriel",
+              "campus": "St. Petersburg",
+              "stage": "Backlog",
+              "agingBand": "🟡 15–30",
+              "department": "142800 - MCOB Executive Education Center"
+            }
+          ]
         },
         {
           "band": "🟢 6–14",
@@ -13165,26 +13207,6 @@
               "stage": "Backlog",
               "agingBand": "🟢 6–14",
               "department": "Florida Inst of Oceanography"
-            },
-            {
-              "title": "Advancement Administrator - Engineering",
-              "reqId": "44897",
-              "notionUrl": "https://www.notion.so/6509ddf757a08256934c01593d4a0bde",
-              "owner": "Gabriel",
-              "campus": "Tampa",
-              "stage": "Backlog",
-              "agingBand": "🟢 6–14",
-              "department": ""
-            },
-            {
-              "title": "Accounting Assistant",
-              "reqId": "44889",
-              "notionUrl": "https://www.notion.so/9259ddf757a083b7ac3901b381c07466",
-              "owner": "Gabriel",
-              "campus": "St. Petersburg",
-              "stage": "Backlog",
-              "agingBand": "🟢 6–14",
-              "department": ""
             },
             {
               "title": "Academic Svcs. Administrator - Chemical Eng",
@@ -13205,16 +13227,6 @@
               "stage": "Recruiter Review",
               "agingBand": "🟢 6–14",
               "department": "511401 - STP Business Adm - Dean Office"
-            },
-            {
-              "title": "Business Development Associate",
-              "reqId": "44861",
-              "notionUrl": "https://www.notion.so/b329ddf757a08366b38101594cdbfc17",
-              "owner": "Gabriel",
-              "campus": "St. Petersburg",
-              "stage": "Backlog",
-              "agingBand": "🟢 6–14",
-              "department": "142800 - MCOB Executive Education Center"
             },
             {
               "title": "Senior Strategic Data Analyst",
@@ -13255,16 +13267,6 @@
               "department": "210500 - Mechanical Engineering"
             },
             {
-              "title": "Staff Assistant",
-              "reqId": "44825",
-              "notionUrl": "https://www.notion.so/aaf9ddf757a08276bf65819114ed7b4b",
-              "owner": "Gabriel",
-              "campus": "St. Petersburg",
-              "stage": "Interview Stage",
-              "agingBand": "🟢 3–5",
-              "department": "511701 - STP COE Deans Office"
-            },
-            {
               "title": "Director Financial Services - Engineering",
               "reqId": "44857",
               "notionUrl": "https://www.notion.so/8189ddf757a08334b0ea01c7143a3f49",
@@ -13286,26 +13288,6 @@
             },
             {
               "title": "Academic Program Specialist",
-              "reqId": "44664",
-              "notionUrl": "https://www.notion.so/03a00b490ef340ba9a073bbc0947fad5",
-              "owner": "Gabriel",
-              "campus": "St. Petersburg",
-              "stage": "Interview Stage",
-              "agingBand": "🟢 3–5",
-              "department": "511413 - STP MCOB Undergraduate Studies"
-            },
-            {
-              "title": "Program Manager",
-              "reqId": "44597",
-              "notionUrl": "https://www.notion.so/2951837b7f484332a9b39a2b268e1de4",
-              "owner": "Gabriel",
-              "campus": "St. Petersburg",
-              "stage": "Offer Stage",
-              "agingBand": "🟢 3–5",
-              "department": "510416 - STP Student Outreach and Support"
-            },
-            {
-              "title": "Academic Program Specialist",
               "reqId": "44654",
               "notionUrl": "https://www.notion.so/26490e8353a045adb1c030f68ac5000a",
               "owner": "Gabriel",
@@ -13323,16 +13305,6 @@
               "stage": "Pre-boarding",
               "agingBand": "🟢 3–5",
               "department": "511724 - STP Secondary Education"
-            },
-            {
-              "title": "Academic Svcs. Administrator - Mechanical Eng",
-              "reqId": "44191",
-              "notionUrl": "https://www.notion.so/8969cc003995496488c89087857ac4e5",
-              "owner": "Gabriel",
-              "campus": "Tampa",
-              "stage": "Interview Stage",
-              "agingBand": "🟢 3–5",
-              "department": "210500 - Mechanical Engineering"
             }
           ]
         },
@@ -13341,62 +13313,153 @@
           "color": "#2A500B",
           "bgLight": "#E4EFD6",
           "status": "Healthy",
-          "records": []
+          "records": [
+            {
+              "title": "Adjunct",
+              "reqId": "44922",
+              "notionUrl": "https://www.notion.so/4f39ddf757a083b080a10172f85d71c2",
+              "owner": "Gabriel",
+              "campus": "St. Petersburg",
+              "stage": "Backlog",
+              "agingBand": "🟢 0–2",
+              "department": "512404 - STP School of Art & Art History"
+            },
+            {
+              "title": "Department Operations Manager 1",
+              "reqId": "44932",
+              "notionUrl": "https://www.notion.so/04b9ddf757a083da968f8164f10ac3ee",
+              "owner": "Gabriel",
+              "campus": "St. Petersburg",
+              "stage": "Backlog",
+              "agingBand": "🟢 0–2",
+              "department": "511294 - STP Journalism And Digital Comm"
+            },
+            {
+              "title": "Other Hourly Professional/Support",
+              "reqId": "44942",
+              "notionUrl": "https://www.notion.so/5009ddf757a083b280a6810e17f926e3",
+              "owner": "Gabriel",
+              "campus": "St. Petersburg",
+              "stage": "Backlog",
+              "agingBand": "🟢 0–2",
+              "department": "250000 - College of Marine Science"
+            },
+            {
+              "title": "OPS Visiting Research Scholar - Civil & Environmental Engineering",
+              "reqId": "44937",
+              "notionUrl": "https://www.notion.so/bab9ddf757a08235b13281580028c262",
+              "owner": "Gabriel",
+              "campus": "Tampa",
+              "stage": "Backlog",
+              "agingBand": "🟢 0–2",
+              "department": "210400 - Civil & Environmental Engr"
+            },
+            {
+              "title": "Advancement Administrator - Engineering",
+              "reqId": "44897",
+              "notionUrl": "https://www.notion.so/6509ddf757a08256934c01593d4a0bde",
+              "owner": "Gabriel",
+              "campus": "Tampa",
+              "stage": "Recruiter Review",
+              "agingBand": "🟢 0–2",
+              "department": ""
+            },
+            {
+              "title": "Accounting Assistant",
+              "reqId": "44889",
+              "notionUrl": "https://www.notion.so/9259ddf757a083b7ac3901b381c07466",
+              "owner": "Gabriel",
+              "campus": "St. Petersburg",
+              "stage": "Interview Stage",
+              "agingBand": "🟢 0–2",
+              "department": ""
+            },
+            {
+              "title": "Staff Assistant",
+              "reqId": "44825",
+              "notionUrl": "https://www.notion.so/aaf9ddf757a08276bf65819114ed7b4b",
+              "owner": "Gabriel",
+              "campus": "St. Petersburg",
+              "stage": "Interview Stage",
+              "agingBand": "🟢 0–2",
+              "department": "511701 - STP COE Deans Office"
+            },
+            {
+              "title": "Academic Program Specialist",
+              "reqId": "44664",
+              "notionUrl": "https://www.notion.so/03a00b490ef340ba9a073bbc0947fad5",
+              "owner": "Gabriel",
+              "campus": "St. Petersburg",
+              "stage": "Interview Stage",
+              "agingBand": "🟢 0–2",
+              "department": "511413 - STP MCOB Undergraduate Studies"
+            },
+            {
+              "title": "Program Manager",
+              "reqId": "44597",
+              "notionUrl": "https://www.notion.so/2951837b7f484332a9b39a2b268e1de4",
+              "owner": "Gabriel",
+              "campus": "St. Petersburg",
+              "stage": "Offer Stage",
+              "agingBand": "🟢 0–2",
+              "department": "510416 - STP Student Outreach and Support"
+            }
+          ]
         }
       ],
       "stageMetrics": [
         {
           "label": "Sourcing",
-          "avgDays": 3,
+          "avgDays": 4,
           "count": 1,
           "color": "#3FA7D6"
         },
         {
           "label": "Recruiter Review",
-          "avgDays": 7,
-          "count": 4,
+          "avgDays": 6,
+          "count": 5,
           "color": "#006747"
         },
         {
           "label": "HM Review",
-          "avgDays": 6,
+          "avgDays": 7,
           "count": 1,
           "color": "#534AB7"
         },
         {
           "label": "Interview Stage",
-          "avgDays": 3,
+          "avgDays": 1,
           "count": 3,
           "color": "#D4880A"
         },
         {
           "label": "Offer Stage",
-          "avgDays": 3,
+          "avgDays": 1,
           "count": 1,
           "color": "#CFC483"
         },
         {
           "label": "Pre-boarding",
-          "avgDays": 5,
+          "avgDays": 6,
           "count": 3,
           "color": "#5B8FA8"
         },
         {
           "label": "Backlog",
-          "avgDays": 9,
-          "count": 4,
+          "avgDays": 5,
+          "count": 6,
           "color": "#888780"
         }
       ],
       "statuses": [
         {
           "label": "Backlog",
-          "count": 5,
+          "count": 7,
           "color": "#888780"
         },
         {
           "label": "Recruiter Review",
-          "count": 4,
+          "count": 5,
           "color": "#006747"
         },
         {
@@ -13441,7 +13504,7 @@
         },
         {
           "label": "Passive Hiring",
-          "count": 8,
+          "count": 9,
           "color": "#1B6A9C"
         },
         {
@@ -13467,7 +13530,7 @@
           "color": "#BA7517",
           "bgLight": "#FAEEDA",
           "bgDark": "#3d2504",
-          "count": 0
+          "count": 1
         },
         {
           "label": "🟢 6–14",
@@ -13476,7 +13539,7 @@
           "color": "#5E8C2E",
           "bgLight": "#EEF5E4",
           "bgDark": "#1a3309",
-          "count": 8
+          "count": 5
         },
         {
           "label": "🟢 3–5",
@@ -13485,7 +13548,7 @@
           "color": "#3B6D11",
           "bgLight": "#EAF3DE",
           "bgDark": "#1a3309",
-          "count": 9
+          "count": 5
         },
         {
           "label": "🟢 0–2",
@@ -13494,13 +13557,13 @@
           "color": "#2A500B",
           "bgLight": "#E4EFD6",
           "bgDark": "#1a3309",
-          "count": 0
+          "count": 9
         }
       ],
       "funnel": [
         {
           "label": "Posted",
-          "count": 52
+          "count": 56
         },
         {
           "label": "Screened",
@@ -13522,12 +13585,12 @@
       "activeFunnel": [
         {
           "label": "Backlog",
-          "count": 4,
+          "count": 6,
           "color": "#888780"
         },
         {
           "label": "Recruiter Review",
-          "count": 4,
+          "count": 5,
           "color": "#006747"
         },
         {
@@ -13559,7 +13622,7 @@
       "reqTypes": [
         {
           "label": "Active",
-          "count": 17,
+          "count": 20,
           "color": "#004d35"
         },
         {
@@ -13574,7 +13637,7 @@
         },
         {
           "label": "Passive",
-          "count": 8,
+          "count": 9,
           "color": "#1B6A9C"
         },
         {
@@ -13604,13 +13667,13 @@
         {
           "label": "Screened",
           "value": 0,
-          "target": 209,
+          "target": 213,
           "invert": false
         },
         {
           "label": "Interviews",
           "value": 3,
-          "target": 209,
+          "target": 213,
           "invert": false
         }
       ],
@@ -14078,25 +14141,25 @@
       "stageMetrics": [
         {
           "label": "Recruiter Review",
-          "avgDays": 82,
+          "avgDays": 83,
           "count": 1,
           "color": "#006747"
         },
         {
           "label": "Interview Stage",
-          "avgDays": 41,
+          "avgDays": 42,
           "count": 1,
           "color": "#D4880A"
         },
         {
           "label": "Pre-boarding",
-          "avgDays": 77,
+          "avgDays": 78,
           "count": 1,
           "color": "#5B8FA8"
         },
         {
           "label": "Backlog",
-          "avgDays": 48,
+          "avgDays": 49,
           "count": 45,
           "color": "#888780"
         }
@@ -14784,6 +14847,16 @@
               "department": "790100 - VP Research"
             },
             {
+              "title": "Coordinator Library Operations",
+              "reqId": "44757",
+              "notionUrl": "https://www.notion.so/2b89ddf757a083d2af828142b16996aa",
+              "owner": "Aidi",
+              "campus": "Tampa",
+              "stage": "HM Review",
+              "agingBand": "🟢 6–14",
+              "department": "400100 - Univ Lib Deans Office"
+            },
+            {
               "title": "Sponsored Research Admin I",
               "reqId": "44759",
               "notionUrl": "https://www.notion.so/fe09ddf757a083e8a3ac01d1a6f6b6e7",
@@ -14832,16 +14905,6 @@
           "status": "Healthy",
           "records": [
             {
-              "title": "Coordinator Library Operations",
-              "reqId": "44757",
-              "notionUrl": "https://www.notion.so/2b89ddf757a083d2af828142b16996aa",
-              "owner": "Aidi",
-              "campus": "Tampa",
-              "stage": "HM Review",
-              "agingBand": "🟢 3–5",
-              "department": "400100 - Univ Lib Deans Office"
-            },
-            {
               "title": "Academic Services Administrator",
               "reqId": "43996",
               "notionUrl": "https://www.notion.so/e96fcdac40284d30a2d6e8ba514c415f",
@@ -14864,31 +14927,31 @@
       "stageMetrics": [
         {
           "label": "Recruiter Review",
-          "avgDays": 28,
+          "avgDays": 29,
           "count": 17,
           "color": "#006747"
         },
         {
           "label": "HM Review",
-          "avgDays": 32,
+          "avgDays": 33,
           "count": 7,
           "color": "#534AB7"
         },
         {
           "label": "Interview Stage",
-          "avgDays": 42,
+          "avgDays": 43,
           "count": 3,
           "color": "#D4880A"
         },
         {
           "label": "Offer Stage",
-          "avgDays": 24,
+          "avgDays": 25,
           "count": 3,
           "color": "#CFC483"
         },
         {
           "label": "Backlog",
-          "avgDays": 28,
+          "avgDays": 29,
           "count": 20,
           "color": "#888780"
         }
@@ -14966,7 +15029,7 @@
           "color": "#5E8C2E",
           "bgLight": "#EEF5E4",
           "bgDark": "#1a3309",
-          "count": 11
+          "count": 12
         },
         {
           "label": "🟢 3–5",
@@ -14975,7 +15038,7 @@
           "color": "#3B6D11",
           "bgLight": "#EAF3DE",
           "bgDark": "#1a3309",
-          "count": 2
+          "count": 1
         },
         {
           "label": "🟢 0–2",
