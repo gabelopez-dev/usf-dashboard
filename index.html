@@ -532,7 +532,7 @@ function renderInsights(data) {
 
   return `<div class="page-head"><div><h1 class="page-title">Insights</h1><p class="page-sub">Internal market intelligence, built on our own recruiting data</p></div></div>
     <div class="grid g-1-1">
-      ${card('Avg. time in stage', timeInStage, { note: 'Average days reqs spend in each stage.' })}
+      ${card('Current time in stage', timeInStage, { note: 'Open Active-type reqs only: average days each req has been in its current stage so far. Not a historical average.', tip: 'Uses Time in Stage (Days), counted from the last stage change. Reqs that changed stage today (0 days) are left out.' })}
       ${card(`Stalled reqs (${stallDays}+ days)`, stallHTML, { note: `Share of each recruiter's Active-type reqs that are ${stallDays}+ days past their last stage change.`, tip: 'Reflects the req mix each recruiter carries; it is not a performance score.' })}
     </div>
     <div class="grid g-3">
@@ -683,7 +683,7 @@ function recruiterCharts(r) {
     : '';
   let html = (aging ? aging + '<div style="height:14px"></div>' : '') + pipelineCards(r, statuses);
   if (stageMetrics.length) {
-    html += card('Avg. time in stage', hbars(stageMetrics, { labelWidth: 130, value: i => i.avgDays, format: v => `${v}d`, extra: i => reqs(i.count) }), { note: 'Average days your reqs spend in each stage.' });
+    html += card('Current time in stage', hbars(stageMetrics, { labelWidth: 130, value: i => i.avgDays, format: v => `${v}d`, extra: i => reqs(i.count) }), { note: 'Your open Active-type reqs only: average days each has been in its current stage so far. Not a historical average.', tip: 'Uses Time in Stage (Days), counted from the last stage change. Reqs that changed stage today (0 days) are left out.' });
   }
   return html;
 }
