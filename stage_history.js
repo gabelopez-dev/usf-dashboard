@@ -162,7 +162,8 @@ function diffRows(snapshot, state, ctx) {
 // ---- durations ------------------------------------------------------------
 // Replays the change log per page. A stay counts only if it started after go-live (it was
 // opened by a non-baseline row) and has ended. Paused intervals are subtracted.
-function computeStays(log) {
+function computeStays(log, countFromMs) {
+  countFromMs = countFromMs || -Infinity;
   const byPage = {};
   log.forEach((r, i) => { (byPage[r.pageId] = byPage[r.pageId] || []).push({ ...r, _i: i }); });
   const stays = [];
@@ -187,7 +188,7 @@ function computeStays(log) {
         return;
       }
       if (stageChanged) {
-        if (open.counted) {
+        if (open.counted && open.start >= countFromMs) {
           let pausedMs = open.pausedMs + (open.pausedSince != null ? Math.max(0, t - open.pausedSince) : 0);
           const total = Math.max(0, t - open.start);
           pausedMs = Math.min(pausedMs, total);
@@ -280,11 +281,14 @@ function run(snapshot, opts) {
     writeJson(metaFile, goLive);
   }
 
-  const stays = computeStays(readJsonl(logFile));
+  // Optional meta.countFromAt: only stays that start on or after it are counted (e.g. after a break).
+  const countFromMs = goLive.countFromAt ? Date.parse(goLive.countFromAt) : -Infinity;
+  const shownDate = goLive.countFromDate || goLive.goLiveDate;
+  const stays = computeStays(readJsonl(logFile), countFromMs);
   const stages = aggregate(stays, now);
   fs.writeFileSync(path.join(dir, 'stay_durations.csv'), staysCsv(stays));
   const summary = {
-    generatedAt: etIso(now), goLiveDate: goLive.goLiveDate, windowDays: WINDOW_DAYS,
+    generatedAt: etIso(now), goLiveDate: shownDate, windowDays: WINDOW_DAYS,
     completedStaysAllTime: stays.length, stages
   };
   writeJson(path.join(dir, 'summary.json'), summary);
@@ -293,7 +297,7 @@ function run(snapshot, opts) {
     '; ' + stays.length + ' completed stay(s) logged in total.');
 
   // Public block: aggregates only.
-  return { goLiveDate: goLive.goLiveDate, windowDays: WINDOW_DAYS, generatedAt: now.toISOString(), stages };
+  return { goLiveDate: shownDate, windowDays: WINDOW_DAYS, generatedAt: now.toISOString(), stages };
 }
 
 module.exports = { run, snapshotFromNotionPages, diffRows, computeStays, aggregate, estimateEntered, etIso, etDate, CHART_STAGES };
