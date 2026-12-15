@@ -1,11 +1,11 @@
 {
-  "lastUpdated": "2026-12-15T21:42:36.798Z",
+  "lastUpdated": "2026-12-15T22:07:38.158Z",
   "summary": {
     "openReqs": 771,
     "avgTimeToFill": 81,
     "filledYTD": 518,
     "failedCancelled": 105,
-    "inOfferStage": 8
+    "inOfferStage": 9
   },
   "campus": [
     {
@@ -42,12 +42,12 @@
     },
     {
       "label": "Backlog",
-      "count": 136,
+      "count": 135,
       "color": "#888780"
     },
     {
       "label": "Recruiter Review",
-      "count": 122,
+      "count": 123,
       "color": "#006747"
     },
     {
@@ -82,12 +82,12 @@
     },
     {
       "label": "Interview Stage",
-      "count": 16,
+      "count": 15,
       "color": "#D4880A"
     },
     {
       "label": "Offer Stage",
-      "count": 8,
+      "count": 9,
       "color": "#CFC483"
     },
     {
@@ -99,12 +99,12 @@
   "activeFunnel": [
     {
       "label": "Recruiter Review",
-      "count": 107,
+      "count": 108,
       "color": "#006747"
     },
     {
       "label": "Backlog",
-      "count": 103,
+      "count": 102,
       "color": "#888780"
     },
     {
@@ -114,7 +114,7 @@
     },
     {
       "label": "Interview Stage",
-      "count": 14,
+      "count": 13,
       "color": "#D4880A"
     },
     {
@@ -124,7 +124,7 @@
     },
     {
       "label": "Offer Stage",
-      "count": 6,
+      "count": 7,
       "color": "#CFC483"
     },
     {
@@ -2932,7 +2932,7 @@
           "notionUrl": "https://www.notion.so/04b9ddf757a083da968f8164f10ac3ee",
           "owner": "Gabriel",
           "campus": "St. Petersburg",
-          "stage": "Backlog",
+          "stage": "Recruiter Review",
           "agingBand": "🟢 0–2",
           "department": "511294 - STP Journalism And Digital Comm"
         },
@@ -2962,7 +2962,7 @@
           "notionUrl": "https://www.notion.so/aaf9ddf757a08276bf65819114ed7b4b",
           "owner": "Gabriel",
           "campus": "St. Petersburg",
-          "stage": "Interview Stage",
+          "stage": "Offer Stage",
           "agingBand": "🟢 0–2",
           "department": "511701 - STP COE Deans Office"
         },
@@ -3646,17 +3646,6 @@
       "notionUrl": "https://www.notion.so/dd4acc2077034382a3f32a36665276e1"
     },
     {
-      "title": "Marine Technician",
-      "reqId": "43422",
-      "owner": "Gabriel",
-      "campus": "St. Petersburg",
-      "stage": "Hired",
-      "department": "Florida Inst of Oceanography",
-      "reqType": "Evergreen",
-      "ttf": 217,
-      "notionUrl": "https://www.notion.so/6b66234d195c4ef49f5f27637e862e2a"
-    },
-    {
       "title": "AVP Athletic Business Analytic Strat",
       "reqId": "43428",
       "owner": "johncalebrese",
@@ -4106,6 +4095,17 @@
       "reqType": "Active",
       "ttf": 147,
       "notionUrl": "https://www.notion.so/b531e03b4a3645f5ab2a0ac1ee2e4a9b"
+    },
+    {
+      "title": "Marine Technician",
+      "reqId": "43422",
+      "owner": "Gabriel",
+      "campus": "St. Petersburg",
+      "stage": "Hired",
+      "department": "Florida Inst of Oceanography",
+      "reqType": "Evergreen",
+      "ttf": 146,
+      "notionUrl": "https://www.notion.so/6b66234d195c4ef49f5f27637e862e2a"
     },
     {
       "title": "Student Assistant - Temporary",
@@ -4568,17 +4568,6 @@
       "reqType": "Active",
       "ttf": 120,
       "notionUrl": "https://www.notion.so/78c847ff5fc64544859bc7a6695f9bf4"
-    },
-    {
-      "title": "Academic Services Administrator - Lead College Scheduler",
-      "reqId": "44221",
-      "owner": "Gabriel",
-      "campus": "Tampa",
-      "stage": "Hired",
-      "department": "511413 - STP MCOB Unc",
-      "reqType": "Passive",
-      "ttf": 119,
-      "notionUrl": "https://www.notion.so/9b90113a81364c14957e9dbf753ce865"
     },
     {
       "title": "Student-Centered Instructional Specialist",
@@ -6504,6 +6493,17 @@
       "reqType": "Active",
       "ttf": 63,
       "notionUrl": "https://www.notion.so/5c5c6b050f924fae811c17419c2eab2e"
+    },
+    {
+      "title": "Academic Services Administrator - Lead College Scheduler",
+      "reqId": "44221",
+      "owner": "Gabriel",
+      "campus": "Tampa",
+      "stage": "Hired",
+      "department": "511413 - STP MCOB Unc",
+      "reqType": "Passive",
+      "ttf": 62,
+      "notionUrl": "https://www.notion.so/9b90113a81364c14957e9dbf753ce865"
     },
     {
       "title": "Applications Developer II",
@@ -10731,13 +10731,6 @@
         "fillRatePct": 100
       },
       {
-        "department": "511413 - STP MCOB Unc",
-        "filled": 1,
-        "failed": 0,
-        "cancelled": 0,
-        "fillRatePct": 100
-      },
-      {
         "department": "471000 - Florida Inst of C",
         "filled": 1,
         "failed": 0,
@@ -10886,6 +10879,13 @@
       },
       {
         "department": "121000 - Molecular Biosciences",
+        "filled": 1,
+        "failed": 0,
+        "cancelled": 0,
+        "fillRatePct": 100
+      },
+      {
+        "department": "511413 - STP MCOB Unc",
         "filled": 1,
         "failed": 0,
         "cancelled": 0,
@@ -11430,12 +11430,12 @@
       },
       {
         "reqType": "Passive",
-        "avgDays": 93,
+        "avgDays": 92,
         "count": 62
       },
       {
         "reqType": "Evergreen",
-        "avgDays": 119,
+        "avgDays": 117,
         "count": 45
       },
       {
@@ -11462,7 +11462,7 @@
       },
       {
         "campus": "St. Petersburg",
-        "avgDays": 83,
+        "avgDays": 81,
         "count": 35
       },
       {
@@ -13353,7 +13353,7 @@
               "notionUrl": "https://www.notion.so/04b9ddf757a083da968f8164f10ac3ee",
               "owner": "Gabriel",
               "campus": "St. Petersburg",
-              "stage": "Backlog",
+              "stage": "Recruiter Review",
               "agingBand": "🟢 0–2",
               "department": "511294 - STP Journalism And Digital Comm"
             },
@@ -13383,7 +13383,7 @@
               "notionUrl": "https://www.notion.so/aaf9ddf757a08276bf65819114ed7b4b",
               "owner": "Gabriel",
               "campus": "St. Petersburg",
-              "stage": "Interview Stage",
+              "stage": "Offer Stage",
               "agingBand": "🟢 0–2",
               "department": "511701 - STP COE Deans Office"
             },
@@ -13463,9 +13463,9 @@
           "color": "#993556"
         },
         {
-          "label": "Backlog",
-          "count": 2,
-          "color": "#888780"
+          "label": "Recruiter Review",
+          "count": 6,
+          "color": "#006747"
         },
         {
           "label": "Targeted Hiring",
@@ -13473,14 +13473,19 @@
           "color": "#3A5A6A"
         },
         {
-          "label": "Recruiter Review",
-          "count": 5,
-          "color": "#006747"
+          "label": "Backlog",
+          "count": 1,
+          "color": "#888780"
         },
         {
           "label": "Interview Stage",
-          "count": 3,
+          "count": 2,
           "color": "#D4880A"
+        },
+        {
+          "label": "Offer Stage",
+          "count": 1,
+          "color": "#CFC483"
         },
         {
           "label": "Screening",
@@ -13575,23 +13580,18 @@
         },
         {
           "label": "Interviews",
-          "count": 3
+          "count": 2
         },
         {
           "label": "Offer",
-          "count": 0
+          "count": 1
         }
       ],
       "activeFunnel": [
         {
           "label": "Recruiter Review",
-          "count": 5,
+          "count": 6,
           "color": "#006747"
-        },
-        {
-          "label": "Interview Stage",
-          "count": 3,
-          "color": "#D4880A"
         },
         {
           "label": "Pre-boarding",
@@ -13599,9 +13599,19 @@
           "color": "#5B8FA8"
         },
         {
-          "label": "Backlog",
+          "label": "Interview Stage",
           "count": 2,
+          "color": "#D4880A"
+        },
+        {
+          "label": "Backlog",
+          "count": 1,
           "color": "#888780"
+        },
+        {
+          "label": "Offer Stage",
+          "count": 1,
+          "color": "#CFC483"
         },
         {
           "label": "Screening",
@@ -13667,7 +13677,7 @@
         },
         {
           "label": "Interviews",
-          "value": 3,
+          "value": 2,
           "target": 213,
           "invert": false
         }
@@ -13694,7 +13704,7 @@
       "filled": 20,
       "failed": 5,
       "ttf": 58,
-      "wip": 7,
+      "wip": 6,
       "agingRecords": [
         {
           "band": "🔴 31+",
@@ -15199,9 +15209,9 @@
     }
   ],
   "stageDuration": {
-    "goLiveDate": "2026-12-15",
+    "goLiveDate": "2027-01-04",
     "windowDays": 90,
-    "generatedAt": "2026-12-15T21:42:36.811Z",
+    "generatedAt": "2026-12-15T22:07:38.165Z",
     "stages": []
   }
 }
