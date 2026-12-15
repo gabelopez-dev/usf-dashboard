@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>CHR Recruiting Dashboard</title>
+<title>Recruiting Dashboard | USF Central Human Resources</title>
 <style>
 :root {
   --green: #006747;
@@ -60,6 +60,7 @@ main { padding: 22px 0 40px; }
 .page-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 12px; margin-bottom: 16px; flex-wrap: wrap; }
 .page-title { font-size: 22px; font-weight: 700; letter-spacing: -.01em; }
 .page-sub { font-size: 13px; color: var(--muted); margin-top: 2px; }
+.site-footer { border-top: 1px solid var(--border); margin-top: 32px; padding: 16px 0 28px; font-size: 12px; color: var(--muted); }
 .footnote { font-size: 12px; color: var(--faint); margin-top: 18px; max-width: 900px; }
 
 /* KPI tiles */
@@ -266,6 +267,10 @@ details.defs[open] summary::before { content: "− "; }
 <main>
   <div class="wrap" id="content"><div class="loading" id="loadingMsg">Loading dashboard data…</div></div>
 </main>
+
+<footer class="site-footer">
+  <div class="wrap">Maintained by Central Human Resources, Recruiting · For internal USF use · Data from the CHR recruiting tracker, updated every 30 minutes.</div>
+</footer>
 
 <div class="scrim" id="scrim"></div>
 <aside class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheetTitle" aria-hidden="true">
@@ -541,7 +546,7 @@ function renderInsights(data) {
     `<div class="col"><span class="col-n">${show(i.count)}</span><div class="col-bar" style="height:${Math.max(3, Math.round(i.count / maxS * 120))}px"></div><span class="col-l">${esc(i.label)}</span></div>`).join('')}</div>`
     : `<p class="empty">No Posted Date data yet</p>`;
 
-  return `<div class="page-head"><div><h1 class="page-title">Insights</h1><p class="page-sub">Internal market intelligence, built on our own recruiting data</p></div></div>
+  return `<div class="page-head"><div><h1 class="page-title">Insights</h1><p class="page-sub">Recruiting trends and benchmarks from CHR requisition data</p></div></div>
     <div class="grid g-1-1">
       ${card('Current time in stage', timeInStage, { note: 'Open Active-type reqs only: average days each req has been in its current stage so far. Not a historical average.', tip: 'Uses Time in Stage (Days), counted from the last stage change. Reqs that changed stage today (0 days) are left out.' })}
       ${card(`Stalled reqs (${stallDays}+ days)`, stallHTML, { note: `Share of each recruiter's Active-type reqs that are ${stallDays}+ days past their last stage change.`, tip: 'Reflects the req mix each recruiter carries; it is not a performance score.' })}
@@ -597,7 +602,7 @@ function renderRecruiter(r) {
   const head = `<div class="rhead">
     <div class="avatar" style="background:${esc(r.bgLight || '#eee')};color:${esc(r.color || '#333')}">${esc(r.initials || '')}</div>
     <div><h1 class="rname">${esc(r.name)}</h1><div class="rsub">${esc(r.campus || '')}</div></div>
-    ${tracker ? `<a class="btn" href="${esc(tracker)}" target="_blank" rel="noopener">Open My Tracker ↗</a>` : ''}
+    ${tracker ? `<a class="btn" href="${esc(tracker)}" target="_blank" rel="noopener">Open tracker ↗</a>` : ''}
   </div>`;
 
   if (!(r.reqs > 0)) {
